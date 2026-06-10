@@ -1,0 +1,7 @@
+# Example token mint list.
+# Copy this file to token_code.txt and put one token mint per line.
+# Do not commit your private trading list.
+
+So11111111111111111111111111111111111111112
+EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+

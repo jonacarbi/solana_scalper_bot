@@ -1,0 +1,13 @@
+# OPTIMIZED SCALPING PARAMETERS FOR PROFITABILITY
+# These parameters ensure each trade covers fees and generates profit
+
+TAKE_PROFIT_PCT=0.035      # 3.5% take profit (covers all fees + profit)
+STOP_LOSS_PCT=0.025        # 2.5% stop loss (quick exit on bad trades)  
+TIMEOUT_SEC=900            # 15 minutes max (faster turnover)
+POSITION_USDC=3.50         # Your budget
+SLIPPAGE_BPS=40            # 0.4% slippage (lower fees)
+PRIORITY_FEE_LAMPORTS=50   # Ultra low priority fees
+
+# Keep these:
+MAX_OPEN_POSITIONS=3
+MAX_TOKENS_PER_SCAN=25

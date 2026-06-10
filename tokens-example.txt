@@ -1,0 +1,6 @@
+# Example tokens file.
+# Copy to tokens.txt only for local use.
+# Lines starting with # are ignored.
+
+So11111111111111111111111111111111111111112
+EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
